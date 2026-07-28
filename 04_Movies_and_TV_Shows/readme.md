@@ -1,13 +1,26 @@
 # Movies & TV Shows Dashboard
 
-## About The Project
-An entertainment analytics dashboard designed to explore trends, ratings, and genre distributions across various movies and TV shows.
+> A comprehensive Power BI report analyzing media databases, focusing on genre distribution and complex filtering.
 
-## UI/UX Highlights
-* Utilized custom visual assets (TV and movie icons) to create an engaging, intuitive interface.
-* Implemented a specific dark/contrast theme (`CY26SU04`) to mimic the feel of modern streaming platforms.
-* Optimized tooltip design to provide additional context without overcrowding the main screen.
+![Movies & TV Shows Dashboard - Main View](assets/movies_main_view.png)
 
-## Backend Highlights
-* Handled data cleansing for large datasets involving varied entertainment metadata.
-* Developed relational models connecting titles, genres, and audience ratings.
+## Project Overview
+This assignment tackles a large dataset of streaming content (Movies and TV Shows) to uncover trends in media production and availability. The core technical focus was on implementing complex cross-filtering and dynamic interactions between multiple visuals, allowing users to drill down into specific genres, countries of origin, and release decades effortlessly.
+
+## Key Features
+* **Complex Cross-Filtering:** Advanced interactivity where selecting one data point dynamically updates all other visuals to reflect the subset.
+* **Categorical Distribution:** Detailed breakdowns of media by type, rating, and global origin.
+* **Dynamic Storytelling:** A layout designed to guide the user from high-level volume metrics down to specific title details.
+
+## Dictionary
+  * `Type`: Movie or TV Show.
+  * `Title`: Name of the content.
+  * `Country`: Country of production.
+  * `Listed_In`: Genres and categories.
+  * `Duration`: Runtime in minutes or number of seasons.
+
+## Team
+This project was developed collaboratively by:
+* **Alicja Świercz** – UI/UX Design
+* **Łukasz Jęcek** – Backend / Data
+* **Ireneusz Bartoszek** – Data Engineering / Analytics

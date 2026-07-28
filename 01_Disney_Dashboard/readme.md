@@ -1,13 +1,25 @@
 # Disney Analytics Dashboard
 
-## About The Project
-This dashboard explores datasets related to the Disney universe. The goal was to present complex data through a friendly, engaging interface that reflects the brand's atmosphere.
+> A Power BI dashboard exploring Disney media and entertainment data with a strong focus on brand-aligned UI/UX.
 
-## UI/UX Highlights
-* Designed a custom layout utilizing Disney brand assets and Mickey Mouse iconography.
-* Structured the visual hierarchy to guide the user's eye naturally through the key metrics.
-* Applied a consistent, custom color theme integrated directly into the Power BI environment.
+![Disney Analytics Dashboard - Main View](assets/disney_main_view.png)
 
-## Backend Highlights
-* Structured the underlying data model to support dynamic filtering.
-* Implemented core DAX measures to calculate key performance indicators.
+## Project Overview
+This project serves as the foundational assignment for the BI Tools Design course. The primary objective was to transform raw entertainment data into an engaging, visually appealing dashboard that reflects the Disney brand identity. The focus was heavily placed on UI/UX principles, ensuring intuitive navigation and clear presentation of key performance indicators (KPIs).
+
+## Key Features
+* **Brand-Aligned UI/UX:** Custom color palettes, typography, and layout designed to match the Disney aesthetic.
+* **KPI Tracking:** Clear, high-level metrics summarizing content volume, release years, and categorization.
+* **Foundational Visualization:** Effective use of bar charts, line graphs, and donut charts to present data clearly without clutter.
+
+## Dictionary
+  * `Title`: Name of the movie or TV show.
+  * `Release Year`: The year the content was released.
+  * `Rating`: Age rating of the content.
+  * `Genre`: Categorization of the media.
+
+## Team
+This project was developed collaboratively by:
+* **Alicja Świercz** – UI/UX Design
+* **Łukasz Jęcek** – Backend / Data
+* **Ireneusz Bartoszek** – Data Engineering / Analytics

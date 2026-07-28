@@ -27,5 +27,5 @@ This project was developed collaboratively by:
 ## Dashboard Gallery
 *Below are additional views of the dashboard highlighting different interactions.*
 
-![Financial KPI View](assets/fitness_financial_kpi.png)
-![Cohort Analysis Details](assets/fitness_cohort_analysis.png)
+![Financial KPI View](../assets/fitness_financial_kpi.png)
+![Cohort Analysis Details](../assets/fitness_cohort_analysis.png)

@@ -2,7 +2,7 @@
 
 > A comprehensive Power BI report analyzing media databases, focusing on genre distribution and complex filtering.
 
-![Movies & TV Shows Dashboard - Main View](assets/movies_main_view.png)
+![Movies & TV Shows Dashboard - Main View](../assets/movies_main_view.png)
 
 ## Project Overview
 This assignment tackles a large dataset of streaming content (Movies and TV Shows) to uncover trends in media production and availability. The core technical focus was on implementing complex cross-filtering and dynamic interactions between multiple visuals, allowing users to drill down into specific genres, countries of origin, and release decades effortlessly.

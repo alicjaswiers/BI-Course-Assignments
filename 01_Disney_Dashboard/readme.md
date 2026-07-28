@@ -2,7 +2,7 @@
 
 > A Power BI dashboard exploring Disney media and entertainment data with a strong focus on brand-aligned UI/UX.
 
-![Disney Analytics Dashboard - Main View](assets/disney_main_view.png)
+![Disney Analytics Dashboard - Main View](../assets/disney_main_view.png)
 
 ## Project Overview
 This project serves as the foundational assignment for the BI Tools Design course. The primary objective was to transform raw entertainment data into an engaging, visually appealing dashboard that reflects the Disney brand identity. The focus was heavily placed on UI/UX principles, ensuring intuitive navigation and clear presentation of key performance indicators (KPIs).

@@ -2,7 +2,7 @@
 
 > A business-focused dashboard designed to track fitness center memberships, cohort retention, and financial KPIs.
 
-![Fitness Membership Analytics - Main View](assets/fitness_main_view.png)
+![Fitness Membership Analytics - Main View](../assets/fitness_main_view.png)
 
 ## Project Overview
 The final assignment in this repository simulates a real-world business intelligence scenario: managing a fitness center's operations. This dashboard is heavily driven by DAX calculations to track customer lifecycles, membership retention, and revenue generation. It demonstrates how BI tools can be directly applied to monitor business health and operational efficiency.
